@@ -1,0 +1,56 @@
+{
+  "businessName": "Cassie Integrated Solar Solutions",
+  "industry": "Oil and Gas / Renewable Energy",
+  "tone": "professional",
+  "tagline": "Powering Nigeria's Future with Sustainable Solar Solutions",
+  "sections": [
+    {
+      "id": "hero",
+      "name": "Hero",
+      "copy": "Cassie Integrated Solar Solutions - Leading the renewable energy revolution in Nigeria. We provide comprehensive solar power solutions for homes, businesses, and industrial facilities across Ihiala and beyond. Experience reliable, sustainable energy that reduces costs and powers progress.",
+      "imagePrompt": "Photorealistic image of a modern Nigerian industrial facility with large solar panel arrays on the rooftop, golden hour lighting, clear blue sky, green grass surroundings, professional photography, sharp focus, representing renewable energy in Nigeria's oil and gas sector",
+      "layout": "centered"
+    },
+    {
+      "id": "about",
+      "name": "About Us",
+      "copy": "Cassie Integrated Solar Solutions is a pioneering renewable energy company bridging Nigeria's oil and gas expertise with cutting-edge solar technology. Based in Ihiala, we deliver integrated solar solutions that empower businesses and communities to transition to clean, reliable energy. Our team combines deep industry knowledge with technical excellence to design, install, and maintain solar systems that meet the unique demands of the Nigerian market. We understand the energy challenges facing our nation and provide solutions that are both economically viable and environmentally responsible.",
+      "imagePrompt": "Professional photograph of Nigerian solar energy engineers in safety gear inspecting a large commercial solar installation, bright natural lighting, modern equipment, collaborative team atmosphere, Nigerian business setting, high-quality corporate photography",
+      "layout": "split"
+    },
+    {
+      "id": "services",
+      "name": "Our Services",
+      "copy": "Solar Power System Design & Installation - Custom-engineered solar solutions for residential, commercial, and industrial applications. We assess your energy needs and design systems that maximize efficiency and ROI.\n\nHybrid Energy Solutions - Seamlessly integrate solar power with existing grid and generator systems for uninterrupted power supply.\n\nEnergy Audits & Consulting - Comprehensive analysis of your current energy consumption with actionable recommendations for optimization and cost reduction.\n\nMaintenance & Support - Scheduled maintenance programs and rapid-response technical support to ensure your solar investment performs at peak efficiency.\n\nOff-Grid Solutions - Complete energy independence for remote locations and facilities requiring reliable standalone power systems.\n\nCommercial & Industrial Projects - Large-scale solar installations for manufacturing plants, warehouses, office complexes, and oil and gas facilities.",
+      "imagePrompt": "Grid layout of six photorealistic images showing various solar installation scenarios in Nigeria: rooftop residential panels, large commercial arrays, technicians performing maintenance, solar-powered industrial equipment, energy monitoring systems, Nigerian business buildings with integrated solar, professional quality photography",
+      "layout": "grid"
+    },
+    {
+      "id": "testimonials",
+      "name": "Client Testimonials",
+      "copy": "\"Cassie Integrated Solar Solutions transformed our energy costs. Our manufacturing facility now runs primarily on solar, cutting our monthly electricity expenses by 70%. The installation was professional and completed on schedule.\" - Managing Director, Industrial Plastics Ltd, Nnewi\n\n\"As a fuel station owner, energy reliability is critical. The hybrid solar system installed by Cassie has eliminated our dependence on generators during power outages. Excellent service and ongoing support.\" - Proprietor, ChukwuEmeka Petroleum Services\n\n\"They provided a complete energy audit for our hotel and designed a solar solution that has paid for itself within 18 months. The team's expertise and professionalism are unmatched in the Southeast region.\" - General Manager, Golden Palm Hotels, Ihiala",
+      "imagePrompt": "Photorealistic image of satisfied Nigerian business owners standing in front of their solar-powered facilities, diverse age groups, professional attire, bright daylight, solar panels visible in background, authentic and trustworthy atmosphere, documentary-style photography",
+      "layout": "cards"
+    },
+    {
+      "id": "faq",
+      "name": "Frequently Asked Questions",
+      "copy": "How long does a solar installation take? - Most residential installations are completed within 3-5 days. Commercial and industrial projects typically take 2-4 weeks depending on system size and complexity.\n\nWhat is the lifespan of a solar system? - Quality solar panels carry 25-year warranties and can operate efficiently for 30+ years. Inverters typically last 10-15 years and are easily replaceable.\n\nCan solar work during the rainy season? - Yes. While solar panels generate maximum power in direct sunlight, they continue producing electricity on cloudy days. Our hybrid systems ensure uninterrupted power year-round.\n\nWhat maintenance is required? - Minimal. We recommend quarterly cleaning of panels and annual professional inspections. Our maintenance packages provide complete peace of mind.\n\nHow much can I save with solar? - Savings vary based on current energy consumption and system size. Most clients see 60-80% reduction in electricity costs, with full return on investment within 2-4 years.\n\nDo you provide financing options? - Yes. We work with financial partners to offer flexible payment plans that make solar accessible to businesses of all sizes.",
+      "imagePrompt": "Clean, modern office setting in Nigeria with solar energy consultation in progress, professional advisor showing charts and solar panel samples to interested clients, bright natural lighting from windows, contemporary Nigerian business environment, professional corporate photography",
+      "layout": "default"
+    },
+    {
+      "id": "contact",
+      "name": "Get In Touch",
+      "copy": "Ready to make the switch to sustainable energy? Contact Cassie Integrated Solar Solutions today for a free consultation and energy audit. Our expert team is ready to design the perfect solar solution for your home or business.\n\nVisit our office in Ihiala or reach out via phone, email, or WhatsApp. Let's power your future together.",
+      "imagePrompt": "Modern Nigerian business office exterior with visible signage, welcoming entrance, solar panels on rooftop, well-maintained landscape, clear blue sky, professional architectural photography, inviting and accessible business location in Ihiala",
+      "layout": "centered"
+    }
+  ],
+  "contact": {
+    "phone": "08061627878",
+    "email": "info@cassiesolar.com.ng",
+    "address": "No 7 Adewale Adebisi Close, Golden Estate, Ihiala, Nigeria",
+    "whatsapp": "https://wa.me/2348061627878"
+  }
+}
