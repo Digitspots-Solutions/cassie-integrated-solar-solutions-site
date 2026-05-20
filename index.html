@@ -3,21 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cassie Integrated Solar Solutions - Powering Nigeria's Future with Sustainable Solar Solutions</title>
+    <title>Dikasimdy Cooperative Bank - Building Financial Security Together</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
     <style>
         :root {
-            --color-primary: #0b1c36;
-            --color-accent: #e8a614;
-            --color-bg: #F8F4EE;
-            --color-text: #0C1E30;
-            --color-surface: #172b49;
-            --color-secondary-accent: #6bacbc;
-            --font-display: 'Libre Baskerville', serif;
-            --font-body: 'Manrope', sans-serif;
-            --border-radius: 4px;
+            --color-primary: #091829;
+            --color-accent: #2281d2;
+            --color-bg: #F2F6FA;
+            --color-text: #081222;
+            --color-surface: #13223b;
+            --color-secondary-accent: #30a777;
+            --font-display: 'Instrument Serif', serif;
+            --font-body: 'DM Sans', sans-serif;
+            --border-radius: 12px;
         }
 
         * {
@@ -35,37 +35,24 @@
             color: var(--color-text);
             background-color: var(--color-bg);
             line-height: 1.6;
-            overflow-x: hidden;
         }
 
-        h1, h2, h3, h4, h5, h6 {
+        h1, h2, h3, h4 {
             font-family: var(--font-display);
-            font-weight: 700;
+            font-weight: 400;
             line-height: 1.2;
-        }
-
-        @keyframes fadeUp {
-            from {
-                opacity: 0;
-                transform: translateY(24px);
-            }
-            to {
-                opacity: 1;
-                transform: none;
-            }
         }
 
         /* Navigation */
         nav {
-            position: fixed;
+            position: sticky;
             top: 0;
-            left: 0;
-            right: 0;
-            background: rgba(11, 28, 54, 0.95);
+            background: rgba(242, 246, 250, 0.95);
             backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 1.25rem 5%;
             z-index: 1000;
-            padding: 1rem 2rem;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
         }
 
         .nav-container {
@@ -78,40 +65,43 @@
 
         .logo {
             font-family: var(--font-display);
-            font-size: 1.25rem;
-            font-weight: 700;
-            color: #ffffff;
-            text-decoration: none;
+            font-size: 1.5rem;
+            color: var(--color-primary);
+            font-weight: 600;
         }
 
         .nav-links {
             display: flex;
             list-style: none;
-            gap: 2rem;
+            gap: 2.5rem;
+            align-items: center;
         }
 
         .nav-links a {
-            color: #ffffff;
             text-decoration: none;
+            color: var(--color-text);
             font-weight: 500;
             transition: color 0.3s ease;
+            font-size: 0.95rem;
         }
 
         .nav-links a:hover {
             color: var(--color-accent);
         }
 
+        /* Mobile Menu Button */
         .mobile-menu-btn {
             display: none;
             flex-direction: column;
             cursor: pointer;
             gap: 4px;
+            z-index: 1001;
         }
 
         .mobile-menu-btn span {
             width: 25px;
             height: 3px;
-            background: #ffffff;
+            background: var(--color-text);
             transition: all 0.3s ease;
             transform-origin: center;
         }
@@ -128,13 +118,14 @@
             transform: rotate(-45deg) translate(6px, -6px);
         }
 
+        /* Mobile Menu */
         .mobile-menu {
             position: fixed;
             top: 70px;
             right: -100%;
             width: 300px;
             height: calc(100vh - 70px);
-            background: var(--color-primary);
+            background: var(--color-bg);
             box-shadow: -2px 0 10px rgba(0,0,0,0.1);
             transition: right 0.3s ease;
             z-index: 999;
@@ -155,7 +146,7 @@
 
         .mobile-menu ul a {
             text-decoration: none;
-            color: #ffffff;
+            color: var(--color-text);
             font-size: 1.1rem;
             font-weight: 500;
             transition: color 0.3s ease;
@@ -167,27 +158,60 @@
             color: var(--color-accent);
         }
 
+        /* Sections */
+        section {
+            padding: 80px 5%;
+            animation: fadeUp 0.6s ease forwards;
+        }
+
+        section:nth-child(2) { animation-delay: 0s; }
+        section:nth-child(3) { animation-delay: 0.1s; }
+        section:nth-child(4) { animation-delay: 0.2s; }
+        section:nth-child(5) { animation-delay: 0.3s; }
+        section:nth-child(6) { animation-delay: 0.4s; }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(24px);
+            }
+            to {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
         /* Hero Section */
         #hero {
             position: relative;
-            height: 100vh;
+            min-height: 100vh;
             display: flex;
             align-items: center;
             justify-content: center;
             text-align: center;
-            color: #ffffff;
+            color: white;
             overflow: hidden;
-            animation: fadeUp 0.6s ease forwards;
+            padding: 120px 5%;
         }
 
-        .hero-image {
+        .hero-bg {
             position: absolute;
             top: 0;
             left: 0;
             width: 100%;
             height: 100%;
-            object-fit: cover;
             z-index: 1;
+        }
+
+        .hero-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
         }
 
         .hero-overlay {
@@ -204,71 +228,53 @@
             position: relative;
             z-index: 3;
             max-width: 900px;
-            padding: 0 2rem;
         }
 
         .hero-content h1 {
             font-size: 3.5rem;
             margin-bottom: 1.5rem;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            letter-spacing: -0.02em;
         }
 
-        .hero-content .tagline {
+        .hero-tagline {
             font-size: 1.5rem;
-            margin-bottom: 2rem;
+            margin-bottom: 1rem;
             font-weight: 300;
+            color: rgba(255, 255, 255, 0.95);
         }
 
         .hero-content p {
-            font-size: 1.125rem;
+            font-size: 1.15rem;
             margin-bottom: 2.5rem;
-            line-height: 1.8;
+            line-height: 1.7;
+            max-width: 750px;
+            margin-left: auto;
+            margin-right: auto;
+            color: rgba(255, 255, 255, 0.9);
         }
 
         .cta-button {
             display: inline-block;
-            background: var(--color-accent);
-            color: var(--color-primary);
             padding: 1rem 2.5rem;
+            background: var(--color-accent);
+            color: white;
             text-decoration: none;
             border-radius: var(--border-radius);
-            font-weight: 700;
-            font-size: 1.125rem;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            font-weight: 500;
+            font-size: 1.05rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(34, 129, 210, 0.3);
         }
 
         .cta-button:hover {
+            background: #1a6cb8;
             transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(232, 166, 20, 0.4);
-        }
-
-        /* Section Styles */
-        section {
-            padding: 80px 2rem;
-            animation: fadeUp 0.6s ease forwards;
-        }
-
-        section:nth-child(2) { animation-delay: 0.1s; }
-        section:nth-child(3) { animation-delay: 0.2s; }
-        section:nth-child(4) { animation-delay: 0.3s; }
-        section:nth-child(5) { animation-delay: 0.4s; }
-        section:nth-child(6) { animation-delay: 0.5s; }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .section-title {
-            font-size: 2.5rem;
-            margin-bottom: 3rem;
-            color: var(--color-primary);
-            text-align: center;
+            box-shadow: 0 6px 20px rgba(34, 129, 210, 0.4);
         }
 
         /* About Section */
         #about {
-            background: #ffffff;
+            background: white;
         }
 
         .about-content {
@@ -279,15 +285,40 @@
         }
 
         .about-image {
-            width: 100%;
-            height: 500px;
-            object-fit: cover;
             border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
         }
 
-        .about-text {
-            font-size: 1.125rem;
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .about-text h2 {
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        .about-text h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--color-accent);
+        }
+
+        .about-text p {
+            font-size: 1.05rem;
             line-height: 1.8;
+            color: var(--color-text);
         }
 
         /* Services Section */
@@ -295,70 +326,163 @@
             background: var(--color-bg);
         }
 
+        #services h2 {
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+
         .services-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 2rem;
-            margin-top: 3rem;
         }
 
         .service-card {
-            background: #ffffff;
+            background: white;
             padding: 2rem;
             border-radius: var(--border-radius);
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
 
         .service-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
         }
 
         .service-card h3 {
+            font-size: 1.4rem;
             color: var(--color-primary);
             margin-bottom: 1rem;
-            font-size: 1.375rem;
         }
 
         .service-card p {
+            font-size: 1rem;
             line-height: 1.7;
+            color: var(--color-text);
         }
 
-        /* Testimonials Section */
-        #testimonials {
-            background: #ffffff;
+        /* Contact Section */
+        #contact {
+            background: var(--color-surface);
+            color: white;
         }
 
-        .testimonials-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
+        .contact-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
         }
 
-        .testimonial-card {
-            background: var(--color-bg);
-            padding: 2rem;
-            border-left: 4px solid var(--color-accent);
+        #contact h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+
+        .contact-intro {
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            line-height: 1.7;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .contact-details {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2.5rem;
             border-radius: var(--border-radius);
+            margin-bottom: 2rem;
         }
 
-        .testimonial-card p {
-            font-style: italic;
-            margin-bottom: 1rem;
+        .contact-item {
+            margin-bottom: 2rem;
+        }
+
+        .contact-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .contact-item h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--color-accent);
+            font-weight: 500;
+        }
+
+        .contact-item p {
+            font-size: 1.05rem;
             line-height: 1.7;
         }
 
-        .testimonial-author {
-            font-weight: 600;
-            color: var(--color-primary);
-            font-style: normal;
+        .contact-item a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-item a:hover {
+            color: var(--color-accent);
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .contact-btn {
+            padding: 1rem 2rem;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .phone-btn {
+            background: var(--color-accent);
+            color: white;
+        }
+
+        .phone-btn:hover {
+            background: #1a6cb8;
+            transform: translateY(-2px);
+        }
+
+        .whatsapp-btn {
+            background: #25D366;
+            color: white;
+        }
+
+        .whatsapp-btn:hover {
+            background: #1fb855;
+            transform: translateY(-2px);
+        }
+
+        .email-btn {
+            background: var(--color-secondary-accent);
+            color: white;
+        }
+
+        .email-btn:hover {
+            background: #288a61;
+            transform: translateY(-2px);
         }
 
         /* FAQ Section */
         #faq {
-            background: var(--color-bg);
+            background: white;
+        }
+
+        #faq h2 {
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 3rem;
+            text-align: center;
         }
 
         .faq-list {
@@ -367,135 +491,78 @@
         }
 
         .faq-item {
-            background: #ffffff;
-            padding: 2rem;
-            margin-bottom: 1.5rem;
-            border-radius: var(--border-radius);
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
         }
 
         .faq-question {
-            font-weight: 700;
             font-size: 1.25rem;
+            font-weight: 500;
             color: var(--color-primary);
-            margin-bottom: 1rem;
+            margin-bottom: 0.75rem;
         }
 
         .faq-answer {
-            line-height: 1.7;
-        }
-
-        /* Contact Section */
-        #contact {
-            background: var(--color-primary);
-            color: #ffffff;
-            text-align: center;
-        }
-
-        #contact .section-title {
-            color: #ffffff;
-        }
-
-        .contact-content {
-            max-width: 800px;
-            margin: 0 auto 3rem;
-            font-size: 1.125rem;
+            font-size: 1.05rem;
             line-height: 1.8;
+            color: var(--color-text);
         }
 
-        .contact-info {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 2rem;
-            margin-bottom: 2rem;
-        }
-
-        .contact-item {
-            background: var(--color-surface);
-            padding: 1.5rem 2rem;
-            border-radius: var(--border-radius);
-            min-width: 250px;
-        }
-
-        .contact-item h3 {
-            font-size: 1rem;
-            margin-bottom: 0.5rem;
-            color: var(--color-accent);
-        }
-
-        .contact-item a {
-            color: #ffffff;
-            text-decoration: none;
-            font-weight: 500;
-        }
-
-        .contact-item a:hover {
-            color: var(--color-accent);
-        }
-
-        .whatsapp-button {
-            display: inline-block;
-            background: #25D366;
-            color: #ffffff;
-            padding: 1rem 2.5rem;
-            text-decoration: none;
-            border-radius: var(--border-radius);
-            font-weight: 700;
-            font-size: 1.125rem;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            margin-top: 1rem;
-        }
-
-        .whatsapp-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
-        }
-
-        /* Floating WhatsApp Button */
+        /* WhatsApp Float Button */
         .whatsapp-float {
             position: fixed;
             bottom: 30px;
             right: 30px;
+            background: #25D366;
+            color: white;
             width: 60px;
             height: 60px;
-            background: #25D366;
-            color: #ffffff;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 2rem;
             text-decoration: none;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            font-size: 2rem;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
             z-index: 999;
-            transition: transform 0.3s ease;
+            transition: all 0.3s ease;
         }
 
         .whatsapp-float:hover {
+            background: #1fb855;
             transform: scale(1.1);
+            box-shadow: 0 6px 25px rgba(37, 211, 102, 0.5);
         }
 
         /* Footer */
         footer {
-            background: var(--color-surface);
-            color: #ffffff;
+            background: var(--color-primary);
+            color: white;
             text-align: center;
-            padding: 2rem;
+            padding: 2rem 5%;
+        }
+
+        footer p {
+            font-size: 0.95rem;
         }
 
         /* Responsive */
         @media (max-width: 1024px) {
-            .hero-content h1 {
-                font-size: 2.5rem;
-            }
-
-            .hero-content .tagline {
-                font-size: 1.25rem;
-            }
-
             section {
-                padding: 60px 1.5rem;
+                padding: 60px 5%;
+            }
+
+            .hero-content h1 {
+                font-size: 2.75rem;
+            }
+
+            .about-content {
+                gap: 3rem;
             }
         }
 
@@ -503,29 +570,30 @@
             .nav-links {
                 display: none;
             }
-
+            
             .mobile-menu-btn {
                 display: flex;
+            }
+
+            section {
+                padding: 48px 5%;
+            }
+
+            #hero {
+                min-height: 90vh;
+                padding: 100px 5%;
             }
 
             .hero-content h1 {
                 font-size: 2rem;
             }
 
-            .hero-content .tagline {
-                font-size: 1.125rem;
+            .hero-tagline {
+                font-size: 1.15rem;
             }
 
             .hero-content p {
                 font-size: 1rem;
-            }
-
-            section {
-                padding: 48px 1.5rem;
-            }
-
-            .section-title {
-                font-size: 2rem;
             }
 
             .about-content {
@@ -533,21 +601,23 @@
                 gap: 2rem;
             }
 
-            .about-image {
-                height: 300px;
+            .about-text h2,
+            #services h2,
+            #contact h2,
+            #faq h2 {
+                font-size: 2rem;
             }
 
             .services-grid {
                 grid-template-columns: 1fr;
             }
 
-            .testimonials-grid {
-                grid-template-columns: 1fr;
+            .contact-buttons {
+                flex-direction: column;
             }
 
-            .contact-info {
-                flex-direction: column;
-                align-items: center;
+            .contact-btn {
+                width: 100%;
             }
 
             .whatsapp-float {
@@ -564,14 +634,13 @@
     <!-- Navigation -->
     <nav>
         <div class="nav-container">
-            <a href="#hero" class="logo">Cassie Solar</a>
+            <div class="logo">Dikasimdy Cooperative Bank</div>
             <ul class="nav-links">
                 <li><a href="#hero">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#services">Services</a></li>
-                <li><a href="#testimonials">Testimonials</a></li>
-                <li><a href="#faq">FAQ</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <li><a href="#faq">FAQ</a></li>
             </ul>
             <div class="mobile-menu-btn">
                 <span></span>
@@ -587,32 +656,35 @@
             <li><a href="#hero">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#services">Services</a></li>
-            <li><a href="#testimonials">Testimonials</a></li>
-            <li><a href="#faq">FAQ</a></li>
             <li><a href="#contact">Contact</a></li>
+            <li><a href="#faq">FAQ</a></li>
         </ul>
     </div>
 
     <!-- Hero Section -->
     <section id="hero">
-        <img src="https://images.pexels.com/photos/32184490/pexels-photo-32184490.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Solar panels on Nigerian industrial facility" class="hero-image">
+        <div class="hero-bg">
+            <img src="https://images.pexels.com/photos/19493826/pexels-photo-19493826.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Dikasimdy Cooperative Bank">
+        </div>
         <div class="hero-overlay"></div>
         <div class="hero-content">
-            <h1>Cassie Integrated Solar Solutions</h1>
-            <p class="tagline">Powering Nigeria's Future with Sustainable Solar Solutions</p>
-            <p>Leading the renewable energy revolution in Nigeria. We provide comprehensive solar power solutions for homes, businesses, and industrial facilities across Ihiala and beyond. Experience reliable, sustainable energy that reduces costs and powers progress.</p>
-            <a href="#contact" class="cta-button">Get Started</a>
+            <h1>Dikasimdy Cooperative Bank</h1>
+            <p class="hero-tagline">Building Financial Security Together</p>
+            <p>Welcome to Dikasimdy Thrift & Credit Society. Your trusted partner in cooperative banking, empowering members across Ihiala and beyond with accessible savings, affordable loans, and financial education. Join a community committed to building wealth together.</p>
+            <a href="#contact" class="cta-button">Get Started Today</a>
         </div>
     </section>
 
     <!-- About Section -->
     <section id="about">
         <div class="container">
-            <h2 class="section-title">About Us</h2>
             <div class="about-content">
-                <img src="https://images.pexels.com/photos/4254167/pexels-photo-4254167.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Nigerian solar energy engineers" class="about-image">
+                <div class="about-image">
+                    <img src="https://images.pexels.com/photos/32836026/pexels-photo-32836026.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="About Dikasimdy Cooperative Bank">
+                </div>
                 <div class="about-text">
-                    <p>Cassie Integrated Solar Solutions is a pioneering renewable energy company bridging Nigeria's oil and gas expertise with cutting-edge solar technology. Based in Ihiala, we deliver integrated solar solutions that empower businesses and communities to transition to clean, reliable energy. Our team combines deep industry knowledge with technical excellence to design, install, and maintain solar systems that meet the unique demands of the Nigerian market. We understand the energy challenges facing our nation and provide solutions that are both economically viable and environmentally responsible.</p>
+                    <h2>About Us</h2>
+                    <p>Dikasimdy Cooperative Bank (Dikasimdy Thrift & Credit Society) is a member-owned financial institution dedicated to promoting financial inclusion and economic empowerment in Ihiala and surrounding communities. We provide safe, reliable, and affordable financial services tailored to the needs of our members. Our cooperative model ensures that every member has a voice and shares in our collective success. With transparent operations, competitive interest rates, and personalized service, we are committed to helping you achieve your financial goals while building a stronger community together.</p>
                 </div>
             </div>
         </div>
@@ -621,85 +693,31 @@
     <!-- Services Section -->
     <section id="services">
         <div class="container">
-            <h2 class="section-title">Our Services</h2>
+            <h2>Our Services</h2>
             <div class="services-grid">
                 <div class="service-card">
-                    <h3>Solar Power System Design & Installation</h3>
-                    <p>Custom-engineered solar solutions for residential, commercial, and industrial applications. We assess your energy needs and design systems that maximize efficiency and ROI.</p>
+                    <h3>Savings Accounts</h3>
+                    <p>Secure your future with our flexible savings plans. Enjoy competitive interest rates, easy deposits, and withdrawal options designed to help you build wealth steadily.</p>
                 </div>
                 <div class="service-card">
-                    <h3>Hybrid Energy Solutions</h3>
-                    <p>Seamlessly integrate solar power with existing grid and generator systems for uninterrupted power supply.</p>
+                    <h3>Affordable Loans</h3>
+                    <p>Access quick, low-interest loans for personal needs, business expansion, education, and emergencies. Our streamlined approval process ensures you get funds when you need them most.</p>
                 </div>
                 <div class="service-card">
-                    <h3>Energy Audits & Consulting</h3>
-                    <p>Comprehensive analysis of your current energy consumption with actionable recommendations for optimization and cost reduction.</p>
+                    <h3>Fixed Deposits</h3>
+                    <p>Maximize your returns with our fixed deposit schemes. Lock in attractive interest rates and watch your money grow with guaranteed returns.</p>
                 </div>
                 <div class="service-card">
-                    <h3>Maintenance & Support</h3>
-                    <p>Scheduled maintenance programs and rapid-response technical support to ensure your solar investment performs at peak efficiency.</p>
+                    <h3>Financial Advisory</h3>
+                    <p>Receive expert guidance on savings strategies, investment opportunities, and financial planning tailored to your unique circumstances and goals.</p>
                 </div>
                 <div class="service-card">
-                    <h3>Off-Grid Solutions</h3>
-                    <p>Complete energy independence for remote locations and facilities requiring reliable standalone power systems.</p>
+                    <h3>Group Savings</h3>
+                    <p>Join or create group savings plans with friends, family, or colleagues. Benefit from collective contributions and shared financial discipline.</p>
                 </div>
                 <div class="service-card">
-                    <h3>Commercial & Industrial Projects</h3>
-                    <p>Large-scale solar installations for manufacturing plants, warehouses, office complexes, and oil and gas facilities.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials Section -->
-    <section id="testimonials">
-        <div class="container">
-            <h2 class="section-title">Client Testimonials</h2>
-            <div class="testimonials-grid">
-                <div class="testimonial-card">
-                    <p>"Cassie Integrated Solar Solutions transformed our energy costs. Our manufacturing facility now runs primarily on solar, cutting our monthly electricity expenses by 70%. The installation was professional and completed on schedule."</p>
-                    <p class="testimonial-author">- Managing Director, Industrial Plastics Ltd, Nnewi</p>
-                </div>
-                <div class="testimonial-card">
-                    <p>"As a fuel station owner, energy reliability is critical. The hybrid solar system installed by Cassie has eliminated our dependence on generators during power outages. Excellent service and ongoing support."</p>
-                    <p class="testimonial-author">- Proprietor, ChukwuEmeka Petroleum Services</p>
-                </div>
-                <div class="testimonial-card">
-                    <p>"They provided a complete energy audit for our hotel and designed a solar solution that has paid for itself within 18 months. The team's expertise and professionalism are unmatched in the Southeast region."</p>
-                    <p class="testimonial-author">- General Manager, Golden Palm Hotels, Ihiala</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ Section -->
-    <section id="faq">
-        <div class="container">
-            <h2 class="section-title">Frequently Asked Questions</h2>
-            <div class="faq-list">
-                <div class="faq-item">
-                    <div class="faq-question">How long does a solar installation take?</div>
-                    <div class="faq-answer">Most residential installations are completed within 3-5 days. Commercial and industrial projects typically take 2-4 weeks depending on system size and complexity.</div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">What is the lifespan of a solar system?</div>
-                    <div class="faq-answer">Quality solar panels carry 25-year warranties and can operate efficiently for 30+ years. Inverters typically last 10-15 years and are easily replaceable.</div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">Can solar work during the rainy season?</div>
-                    <div class="faq-answer">Yes. While solar panels generate maximum power in direct sunlight, they continue producing electricity on cloudy days. Our hybrid systems ensure uninterrupted power year-round.</div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">What maintenance is required?</div>
-                    <div class="faq-answer">Minimal. We recommend quarterly cleaning of panels and annual professional inspections. Our maintenance packages provide complete peace of mind.</div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">How much can I save with solar?</div>
-                    <div class="faq-answer">Savings vary based on current energy consumption and system size. Most clients see 60-80% reduction in electricity costs, with full return on investment within 2-4 years.</div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">Do you provide financing options?</div>
-                    <div class="faq-answer">Yes. We work with financial partners to offer flexible payment plans that make solar accessible to businesses of all sizes.</div>
+                    <h3>Membership Benefits</h3>
+                    <p>Enjoy dividends, priority loan access, financial literacy training, and participation in decision-making processes as a valued member of our cooperative.</p>
                 </div>
             </div>
         </div>
@@ -708,39 +726,82 @@
     <!-- Contact Section -->
     <section id="contact">
         <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
             <div class="contact-content">
-                <p>Ready to make the switch to sustainable energy? Contact Cassie Integrated Solar Solutions today for a free consultation and energy audit. Our expert team is ready to design the perfect solar solution for your home or business.</p>
-                <p>Visit our office in Ihiala or reach out via phone, email, or WhatsApp. Let's power your future together.</p>
+                <h2>Contact Us</h2>
+                <p class="contact-intro">Visit us at our office or get in touch today to learn more about membership and our services.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <h3>Office Address</h3>
+                        <p>No 7 Adewale Adebisi Close, Golden Estate, Ihiala, Anambra State, Nigeria</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Phone</h3>
+                        <p><a href="tel:+2348061627878">+234 806 162 7878</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Business Hours</h3>
+                        <p>Monday - Friday: 8:00 AM - 5:00 PM<br>
+                        Saturday: 9:00 AM - 2:00 PM<br>
+                        Sunday: Closed</p>
+                    </div>
+                </div>
+                <p style="margin-top: 2rem; line-height: 1.7;">Our team is ready to answer your questions and guide you through the membership process. Experience the difference of banking with a cooperative that puts your interests first.</p>
+                <div class="contact-buttons">
+                    <a href="tel:+2348061627878" class="contact-btn phone-btn">Call Us</a>
+                    <a href="https://wa.me/2348061627878" class="contact-btn whatsapp-btn" target="_blank">WhatsApp</a>
+                    <a href="mailto:info@dikasimdy.com" class="contact-btn email-btn">Email Us</a>
+                </div>
             </div>
-            <div class="contact-info">
-                <div class="contact-item">
-                    <h3>Phone</h3>
-                    <a href="tel:08061627878">08061627878</a>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">How do I become a member?</div>
+                    <div class="faq-answer">Visit our office with a valid ID, proof of address, and passport photographs. Complete the membership form and pay the registration fee. Membership is open to individuals and groups within our service area.</div>
                 </div>
-                <div class="contact-item">
-                    <h3>Email</h3>
-                    <a href="mailto:info@cassiesolar.com.ng">info@cassiesolar.com.ng</a>
+                <div class="faq-item">
+                    <div class="faq-question">What are the membership requirements?</div>
+                    <div class="faq-answer">You must be 18 years or older, reside or work in our operational area, provide valid identification, and pay the one-time registration fee plus initial share capital contribution.</div>
                 </div>
-                <div class="contact-item">
-                    <h3>Address</h3>
-                    <p>No 7 Adewale Adebisi Close, Golden Estate, Ihiala, Nigeria</p>
+                <div class="faq-item">
+                    <div class="faq-question">How quickly can I access a loan?</div>
+                    <div class="faq-answer">Once you meet the eligibility criteria (minimum savings period and shares held), loan applications are typically processed within 3-5 business days after submission of required documents.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Are my savings safe?</div>
+                    <div class="faq-answer">Yes. We operate under regulatory guidelines, maintain proper accounting records, and implement strict security measures. Member deposits are protected and insured.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What interest rates do you offer?</div>
+                    <div class="faq-answer">We offer competitive rates that vary by product. Savings accounts currently earn attractive interest, while loan rates remain among the most affordable in the market. Contact us for current rates.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Can I withdraw my savings anytime?</div>
+                    <div class="faq-answer">Yes, regular savings can be withdrawn subject to notice periods specified in your account terms. Fixed deposits have specific maturity dates for optimal returns.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Do you offer business loans?</div>
+                    <div class="faq-answer">Absolutely. We provide business loans to help members start or expand their enterprises. Requirements include a viable business plan and meeting our lending criteria.</div>
                 </div>
             </div>
-            <a href="https://wa.me/2348061627878" class="whatsapp-button" target="_blank">Message Us on WhatsApp</a>
         </div>
     </section>
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2024 Cassie Integrated Solar Solutions</p>
+        <div class="container">
+            <p>&copy; 2024 Dikasimdy Cooperative Bank. All rights reserved.</p>
+        </div>
     </footer>
 
-    <!-- Floating WhatsApp Button -->
+    <!-- WhatsApp Float Button -->
     <a href="https://wa.me/2348061627878" class="whatsapp-float" target="_blank">
-        <svg width="30" height="30" fill="currentColor" viewBox="0 0 16 16">
-            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
-        </svg>
+        &#10148;
     </a>
 
     <script>
